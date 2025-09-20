@@ -28,7 +28,10 @@ A comprehensive **Student Door Lock and Unlock System** with **Face Recognition*
 
 ## 🚀 Quick Start
 
-### 1. **Install Dependencies**
+### 1. **Prerequisites**
+- **Python**: 3.9 - 3.10 is recommended. The `face-recognition` library can have compatibility issues with newer versions like Python 3.11+.
+
+### 2. **Install Dependencies**
 ```bash
 pip install --user streamlit pandas plotly opencv-python pillow numpy face-recognition pymongo certifi
 ```
@@ -218,4 +221,3 @@ Door_Lock_and_unlock_project/
 ```
 
 **Your Door Lock System is ready for complete management! 🎉**
-
